@@ -1,0 +1,31 @@
+# Hi, I'm Bruce 👋
+
+I'm a high school senior in West Des Moines, Iowa. I make iPhone apps, games and websites, and I speak English and Chinese.
+
+**[My page](https://brucesweater.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/bruce-gao-40a001339/)** · **[Instagram](https://www.instagram.com/brucesweater/)**
+
+## My apps on the App Store
+
+All five are free.
+
+| | App | What it does |
+| :---: | :--- | :--- |
+| <a href="https://apps.apple.com/us/app/bruce-run/id6827835863"><img src="images/bruce-run.png" width="64" alt="Bruce Run icon"></a> | **[Bruce Run](https://apps.apple.com/us/app/bruce-run/id6827835863)** | An endless rooftop runner starring me, with more than 20 cities and worlds. [Play it in your browser](https://brucegao.org/) or [read the code](https://github.com/brucesweater/bruce-run-ios). |
+| <a href="https://apps.apple.com/us/app/unhook-quit-bad-habits/id6832849658"><img src="images/unhook.png" width="64" alt="Unhook icon"></a> | **[Unhook](https://apps.apple.com/us/app/unhook-quit-bad-habits/id6832849658)** | Helps you quit a bad habit one day at a time. No account, and everything stays on your iPhone. |
+| <a href="https://apps.apple.com/us/app/bruce-speech/id6809584775"><img src="images/bruce-speech.png" width="64" alt="Bruce Speech icon"></a> | **[Bruce Speech](https://apps.apple.com/us/app/bruce-speech/id6809584775)** | Practice all 12 speech and debate events with real timers and prompts. Works offline. |
+| <a href="https://apps.apple.com/us/app/knotbloom/id6832156715"><img src="images/knotbloom.png" width="64" alt="Knotbloom icon"></a> | **[Knotbloom](https://apps.apple.com/us/app/knotbloom/id6832156715)** | An untangling puzzle: drag the dots until no threads cross, and a picture appears. |
+| <a href="https://apps.apple.com/us/app/pocket-court/id6796332115"><img src="images/pocket-court.png" width="64" alt="Pocket Court icon"></a> | **[Pocket Court](https://apps.apple.com/us/app/pocket-court/id6796332115)** | Tilt your phone to roll the ball into the goal. |
+
+## Try these in your browser
+
+| | |
+| :---: | :---: |
+| <a href="https://brucesweater.github.io/particle-3d/"><img src="images/p-particle.png" width="400" alt="A black hole made of particles"></a><br>**[Particle 3D](https://brucesweater.github.io/particle-3d/)** · [code](https://github.com/brucesweater/particle-3d)<br>Move black holes and galaxies with your hand | <a href="https://brucesweater.github.io/bruce-vision/"><img src="images/p-vision.png" width="400" alt="Camera effects: a filter window, webs, shields"></a><br>**[Bruce Vision](https://brucesweater.github.io/bruce-vision/)** · [code](https://github.com/brucesweater/bruce-vision)<br>Hands-free camera effects |
+| <a href="https://brucesweater.github.io/daybook/?demo"><img src="images/p-daybook.png" width="400" alt="Daybook: a month calendar beside a to-do list"></a><br>**[Daybook](https://brucesweater.github.io/daybook/?demo)** · [code](https://github.com/brucesweater/daybook)<br>A to-do list that shows how long each task has waited | <a href="https://brucesweater.github.io/fog-mirror/"><img src="images/p-fog.png" width="400" alt="A laptop screen covered in fog"></a><br>**[Fog Mirror](https://brucesweater.github.io/fog-mirror/)** · [code](https://github.com/brucesweater/fog-mirror)<br>Write on a foggy screen with your finger |
+
+**Also here:** [Timeleaf 时笺](https://github.com/brucesweater/timeleaf), an iOS app for sealed letters to your future self.
+
+## How I work
+
+I build with [Claude Code](https://claude.com/claude-code), an AI coding tool. I come up with the ideas, decide how things should look and
+work, try them on real devices and keep going until they feel right.
