@@ -25,6 +25,17 @@ All five are free.
 
 **Also here:** [Admit Compass](https://brucesweater.github.io/admit-compass/) ([code](https://github.com/brucesweater/admit-compass)), which estimates your chances at 3,510 U.S. colleges, and [Timeleaf 时笺](https://github.com/brucesweater/timeleaf), an iOS app for sealed letters to your future self.
 
+## 3D worlds
+
+These open in a computer's browser. The big ones take a few seconds to load.
+
+| | |
+| :---: | :---: |
+| <a href="https://brucesweater.github.io/tokyo-tower-333/"><img src="images/w-tower.jpg" width="400" alt="Tokyo Tower at sunset with Mount Fuji"></a><br>**[Tokyo Tower](https://brucesweater.github.io/tokyo-tower-333/)** · [code](https://github.com/brucesweater/tokyo-tower-333)<br>Turn the day into night over Tokyo | <a href="https://brucesweater.github.io/one-to-one/"><img src="images/w-one.jpg" width="400" alt="Maps of New York, Tokyo and Washington, D.C."></a><br>**[One to One](https://brucesweater.github.io/one-to-one/)** · [code](https://github.com/brucesweater/one-to-one)<br>New York, Tokyo and Washington, D.C. in blocks, at real size |
+| <a href="https://brucesweater.github.io/wet-paint/"><img src="images/w-paint.jpg" width="400" alt="Paintings in gold frames"></a><br>**[Wet Paint](https://brucesweater.github.io/wet-paint/)** · [code](https://github.com/brucesweater/wet-paint)<br>Step inside famous paintings made of moving brushstrokes | <a href="https://brucesweater.github.io/kagari/dist/"><img src="images/w-kagari.jpg" width="400" alt="A wooden town with a red tower at dusk"></a><br>**[Kagari 篝之国](https://brucesweater.github.io/kagari/dist/)** · [code](https://github.com/brucesweater/kagari)<br>A country of craftsmen where every wall can fall |
+
+**More worlds:** [YAKŌ 夜行](https://brucesweater.github.io/yako-tokyo/dist/), [Ten Masterpieces](https://brucesweater.github.io/ten-masterpieces/), [Apple Park](https://brucesweater.github.io/apple-park/), [The President's House](https://brucesweater.github.io/presidents-house/) and [15 smaller ones](https://brucesweater.github.io/browser-worlds/).
+
 ## How I work
 
 I build with [Claude Code](https://claude.com/claude-code), an AI coding tool. I come up with the ideas, decide how things should look and
