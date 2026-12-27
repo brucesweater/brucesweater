@@ -2,7 +2,7 @@
 
 I'm a high school senior in West Des Moines, Iowa. I make iPhone apps, games and websites, and I speak English and Chinese.
 
-**[My page](https://brucesweater.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/bruce-gao-40a001339/)** · **[Instagram](https://www.instagram.com/brucesweater/)**
+**[My page](https://brucegao.org/)** · **[LinkedIn](https://www.linkedin.com/in/bruce-gao-40a001339/)** · **[Instagram](https://www.instagram.com/brucesweater/)**
 
 ## My apps on the App Store
 
@@ -10,7 +10,7 @@ All five are free.
 
 | App | What it does |
 | :---: | :--- |
-| <a href="https://apps.apple.com/us/app/bruce-run/id6827835863"><img src="images/bruce-run.png" width="72" alt="Bruce Run icon"></a><br>**[Bruce Run](https://apps.apple.com/us/app/bruce-run/id6827835863)** | An endless rooftop runner starring me, with more than 20 cities and worlds. [Play it in your browser](https://brucegao.org/) or [read the code](https://github.com/brucesweater/bruce-run-ios). |
+| <a href="https://apps.apple.com/us/app/bruce-run/id6827835863"><img src="images/bruce-run.png" width="72" alt="Bruce Run icon"></a><br>**[Bruce Run](https://apps.apple.com/us/app/bruce-run/id6827835863)** | An endless rooftop runner starring me, with more than 20 cities and worlds. [Play it in your browser](https://brucesweater.github.io/bruce-run/) or [read the code](https://github.com/brucesweater/bruce-run-ios). |
 | <a href="https://apps.apple.com/us/app/unhook-quit-bad-habits/id6832849658"><img src="images/unhook.png" width="72" alt="Unhook icon"></a><br>**[Unhook](https://apps.apple.com/us/app/unhook-quit-bad-habits/id6832849658)** | Helps you quit a bad habit one day at a time. No account, and everything stays on your iPhone. [Read the code](https://github.com/brucesweater/unhook-ios). |
 | <a href="https://apps.apple.com/us/app/bruce-speech/id6809584775"><img src="images/bruce-speech.png" width="72" alt="Bruce Speech icon"></a><br>**[Bruce Speech](https://apps.apple.com/us/app/bruce-speech/id6809584775)** | Practice all 12 speech and debate events with real timers and prompts. Works offline. |
 | <a href="https://apps.apple.com/us/app/knotbloom/id6832156715"><img src="images/knotbloom.png" width="72" alt="Knotbloom icon"></a><br>**[Knotbloom](https://apps.apple.com/us/app/knotbloom/id6832156715)** | An untangling puzzle: drag the dots until no threads cross, and a picture appears. |
