@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruce Run</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://brucesweater.github.io/bruce-run/play/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bruce Run · Play in your browser">
+<meta property="og:description" content="Run the rooftops of more than 20 cities and worlds. Free, no sign-in, works on Chromebooks.">
+<meta property="og:image" content="https://brucesweater.github.io/bruce-run/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1338">
+<!-- Bruce Run lived here from 2026-12-06 to 2026-12-27. Its saves are in this address's localStorage (br.*), which the game's
+     new address cannot read, so they travel in the link's # part (never sent to a server). The game takes them once, only from
+     this address and only when they hold more runs than its own (bruce-run-web, src/web/index.html, "moved house").
+     The saves here are never deleted. `from` keeps old copies of the previous forward (new address -> here) from looping. -->
+<script>
+(function () {
+  var home = "https://brucesweater.github.io/bruce-run/play/", q = new URLSearchParams(location.search), hash = location.hash;
+  try {
+    if (navigator.serviceWorker) navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { if (/\/play\/$/.test(r.scope)) r.unregister(); }); });
+    if (window.caches) caches.keys().then(function (ks) { ks.forEach(function (k) { if (k.indexOf("brw-") === 0) caches.delete(k); }); });
+  } catch (e) {}
+  try {
+    var keys = {}, n = 0, size = 0;
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i), v;
+      if (k.indexOf("br.") !== 0 || k === "br.$probe") continue;
+      v = localStorage.getItem(k);
+      if (v.length > 200000 || size + v.length > 900000) continue;
+      keys[k] = v; n++; size += v.length;
+    }
+    if (n) hash = "#brmove=" + encodeURIComponent(JSON.stringify(keys));
+  } catch (e) {}
+  q.delete("v");
+  if (q.has("from")) { window.BR_STOP = home; return; }     // came back here once already: show the link, never loop
+  q.set("from", "brucegao.org");
+  location.replace(home + "?" + q + hash);
+})();
+</script>
+<style>
+  html, body { height: 100%; margin: 0; background: #0b1338; color: #fff; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { display: grid; place-items: center; text-align: center; }
+  a { color: #ffd166; }
+</style>
+</head>
+<body><p>Bruce Run has a new address:<br><a href="https://brucesweater.github.io/bruce-run/play/" referrerpolicy="origin">brucesweater.github.io/bruce-run</a></p></body>
+</html>
